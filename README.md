@@ -4,8 +4,8 @@ A full-stack solution for the Chitkara Full Stack Engineering Challenge. The app
 
 ## Live Links
 
-- Frontend: To be added after deployment
-- API base URL: To be added after deployment
+- Frontend: https://node-hierarchy-analyzer-nine.vercel.app
+- API base URL: https://node-hierarchy-analyzer-nine.vercel.app
 - API endpoint: `POST /bfhl`
 
 ## Features
