@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visualize directed node hierarchies and cycles.">
+  <title>Hierarchy Lab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Full Stack Engineering Challenge</p>
+        <h1>Node Hierarchy Analyzer</h1>
+        <p>Enter parent-child edges to build trees and identify cycles.</p>
+      </div>
+      <div class="author">
+        <strong>Shreshtha Maheshwari</strong>
+        <span>Roll No. 2311981483</span>
+      </div>
+    </header>
+
+    <section class="workspace">
+      <form id="graphForm" class="input-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="step-label">Input</p>
+            <h2>Enter relationships</h2>
+          </div>
+          <button type="button" id="sampleButton" class="text-button">Load sample</button>
+        </div>
+
+        <label for="nodeInput">One edge per line, or enter a JSON array</label>
+        <textarea id="nodeInput" spellcheck="false" placeholder="A->B&#10;A->C&#10;B->D" required>A->B
+A->C
+B->D
+C->E</textarea>
+        <p class="input-hint">Each node must be one uppercase letter: <code>X-&gt;Y</code></p>
+
+        <button type="submit" id="submitButton" class="primary-button">
+          <span>Analyze hierarchy</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+
+      <section class="result-panel" aria-live="polite">
+        <div class="panel-heading">
+          <div>
+            <p class="step-label">Result</p>
+            <h2>Analysis</h2>
+          </div>
+          <span id="statusBadge" class="status-badge">Ready</span>
+        </div>
+
+        <div id="errorBox" class="error-box" hidden></div>
+        <div id="emptyState" class="empty-state">
+          <div class="empty-icon">↳</div>
+          <h3>Your graph will appear here</h3>
+          <p>Submit the relationships to see trees, depth, and cycle insights.</p>
+        </div>
+        <div id="results" hidden></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
